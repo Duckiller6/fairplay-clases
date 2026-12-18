@@ -237,6 +237,12 @@
     @media(max-width:360px){
       .brand{font-size:.9rem;letter-spacing:.04em}
     }
+      .school-poster{display:block;width:min(100%,680px);margin:0 auto 28px;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+    .school-poster img{display:block;width:100%;height:auto}
+    .school-signup{display:flex;justify-content:center;margin:0 auto 32px}
+    .school-signup .btn{min-height:48px;text-align:center;max-width:100%}
+    @media(max-width:600px){.school-signup .btn{width:100%}}
+    .school-poster:focus-visible{outline:3px solid var(--pink);outline-offset:4px}
   </style>
 
 
@@ -346,8 +352,12 @@
     <div class="section-head">
       <h2 data-i18n="t45">Escuela trimestral</h2>
       <p data-i18n="t46">Para quienes buscan continuidad: mismo día y hora cada semana, grupo organizado por nivel y un trimestre completo de entrenamiento.</p>
-      <div class="notice"><strong data-i18n="t47">Cupos completos hasta enero de 2027.</strong> <span data-i18n="t48">A mediados de noviembre se abrirá el plazo para apuntarse a la lista de espera del próximo trimestre.</span></div>
+      <div class="notice"><strong data-i18n="t47">Lista de espera abierta para enero-marzo de 2027.</strong> <span data-i18n="t48">Podés apuntarte hasta la primera semana de enero.</span></div>
     </div>
+    <a class="school-poster" href="/cartel-escuela.html" target="_blank" rel="noopener" aria-label="Ver cartel de la escuela trimestral">
+      <img src="/cartel-escuela.webp" width="787" height="789" alt="Cartel de la escuela de pádel Fairplay para adultos y niños, enero-marzo 2027" loading="eager">
+    </a>
+    <div class="school-signup"><a class="btn" href="https://forms.gle/BsnJMaqTBU5ytmrSA" target="_blank" rel="noopener" data-i18n="schoolSignup">Apuntarme a la lista de espera</a></div>
     <div class="grid">
       <article class="card">
         <span class="tag" data-i18n="t49">Formato estable</span>
@@ -365,8 +375,8 @@
         <span class="tag" data-i18n="t57">Precio por trimestre</span>
         <h3 data-i18n="t26">Tarifas</h3>
         <div class="price-list">
-          <div class="price-row"><span data-i18n="t58">Lunes a viernes antes de las 18 h o sábado</span><span>165 €</span></div>
-          <div class="price-row"><span data-i18n="t59">Lunes a viernes después de las 18 h</span><span>195 €</span></div>
+          <div class="price-row"><span data-i18n="t58">Lunes a viernes de 9 a 18 h</span><span>165 €</span></div>
+          <div class="price-row"><span data-i18n="t59">Lunes a viernes de 18 a 22 h</span><span>195 €</span></div>
           <div class="price-row"><span data-i18n="t60">Escuela infantil</span><span>150 €</span></div>
         </div>
         <a class="btn" href="https://wa.me/34644390977?text=Hola%20Pato%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20escuela%20trimestral" target="_blank" data-i18n="t61">Consultar lista de espera</a>
@@ -494,8 +504,8 @@
     "t44": "Una vez acordado el horario, te indicamos cómo dejarla confirmada.",
     "t45": "Escuela trimestral",
     "t46": "Para quienes buscan continuidad: mismo día y hora cada semana, grupo organizado por nivel y un trimestre completo de entrenamiento.",
-    "t47": "Cupos completos hasta enero de 2027.",
-    "t48": "A mediados de noviembre se abrirá el plazo para apuntarse a la lista de espera del próximo trimestre.",
+    "t47": "Lista de espera abierta para enero-marzo de 2027.",
+    "t48": "Podés apuntarte hasta la primera semana de enero.",
     "t49": "Formato estable",
     "t50": "Cómo funciona",
     "t51": "1 hora por semana.",
@@ -505,10 +515,11 @@
     "t55": "Se recuperan festivos y días de lluvia.",
     "t56": "Trimestres publicados por el club: enero-marzo, abril-junio y septiembre-noviembre. También hay tarifa infantil.",
     "t57": "Precio por trimestre",
-    "t58": "Lunes a viernes antes de las 18 h o sábado",
-    "t59": "Lunes a viernes después de las 18 h",
+    "t58": "Lunes a viernes de 9 a 18 h",
+    "t59": "Lunes a viernes de 18 a 22 h",
     "t60": "Escuela infantil",
     "t61": "Consultar lista de espera",
+    "schoolSignup": "Apuntarme a la lista de espera",
     "t62": "¿Cuál te conviene?",
     "t63": "Las dos opciones sirven para mejorar; cambia principalmente la flexibilidad y la continuidad.",
     "t64": "Horario",
@@ -593,8 +604,8 @@
     "t44": "Once we've agreed on a time, we'll explain how to confirm your lesson.",
     "t45": "Term-based academy",
     "t46": "For regular training: the same day and time every week, a group organised by level and a full term of training.",
-    "t47": "Fully booked until January 2027.",
-    "t48": "Registration for next term's waiting list will open in mid-November.",
+    "t47": "Waiting list open for January–March 2027.",
+    "t48": "You can join until the first week of January.",
     "t49": "Regular schedule",
     "t50": "How it works",
     "t51": "1 hour per week.",
@@ -604,10 +615,11 @@
     "t55": "Lessons missed due to public holidays or rain are made up.",
     "t56": "The club's published terms: January–March, April–June and September–November. A children's rate is also available.",
     "t57": "Price per term",
-    "t58": "Monday to Friday before 6 pm, or Saturday",
-    "t59": "Monday to Friday after 6 pm",
+    "t58": "Monday to Friday, 9 am to 6 pm",
+    "t59": "Monday to Friday, 6 pm to 10 pm",
     "t60": "Children's academy",
     "t61": "Ask about the waiting list",
+    "schoolSignup": "Join the waiting list",
     "t62": "Which option suits you?",
     "t63": "Both options help you improve; the main differences are flexibility and regularity.",
     "t64": "Schedule",
@@ -692,8 +704,8 @@
     "t44": "Un cop acordat l'horari, t'indiquem com confirmar la classe.",
     "t45": "Escola trimestral",
     "t46": "Per a qui busca continuïtat: el mateix dia i hora cada setmana, grup organitzat per nivell i un trimestre complet d'entrenament.",
-    "t47": "Places completes fins al gener de 2027.",
-    "t48": "A mitjan novembre s'obrirà el termini per apuntar-se a la llista d'espera del proper trimestre.",
+    "t47": "Llista d’espera oberta per al gener-març de 2027.",
+    "t48": "T’hi pots apuntar fins a la primera setmana de gener.",
     "t49": "Format estable",
     "t50": "Com funciona",
     "t51": "1 hora per setmana.",
@@ -703,10 +715,11 @@
     "t55": "Es recuperen els festius i els dies de pluja.",
     "t56": "Trimestres publicats pel club: gener-març, abril-juny i setembre-novembre. També hi ha tarifa infantil.",
     "t57": "Preu per trimestre",
-    "t58": "De dilluns a divendres abans de les 18 h o dissabte",
-    "t59": "De dilluns a divendres després de les 18 h",
+    "t58": "De dilluns a divendres de 9 a 18 h",
+    "t59": "De dilluns a divendres de 18 a 22 h",
     "t60": "Escola infantil",
     "t61": "Consulta la llista d'espera",
+    "schoolSignup": "Apuntar-me a la llista d’espera",
     "t62": "Quina opció et convé?",
     "t63": "Totes dues opcions serveixen per millorar; canvien principalment la flexibilitat i la continuïtat.",
     "t64": "Horari",
@@ -763,7 +776,7 @@
     "t16": "Une formule plus souple pour vous entraîner seul ou avec votre propre groupe, aux jours qui vous conviennent, selon les disponibilités du club.",
     "t17": "Plus de souplesse",
     "t18": "Entraînez-vous à votre rythme",
-    "t19": "Du lundi au vendredi avant 18 h, ou le samedi.",
+    "t19": "Du lundi au vendredi de 9 h à 18 h.",
     "t20": "Choisissez vos jours selon les disponibilités.",
     "t21": "Prenez un cours seul ou avec votre groupe d'amis.",
     "t22": "Si vous souhaitez partager un cours, nous ne recherchons pas de partenaires : vous devrez constituer votre propre groupe.",
@@ -791,8 +804,8 @@
     "t44": "Une fois l'horaire convenu, nous vous indiquons comment confirmer votre cours.",
     "t45": "École trimestrielle",
     "t46": "Pour un entraînement régulier : le même jour et à la même heure chaque semaine, un groupe organisé par niveau et un trimestre complet d'entraînement.",
-    "t47": "Complet jusqu'en janvier 2027.",
-    "t48": "Les inscriptions sur la liste d'attente du prochain trimestre ouvriront à la mi-novembre.",
+    "t47": "Liste d’attente ouverte pour janvier-mars 2027.",
+    "t48": "Vous pouvez vous inscrire jusqu’à la première semaine de janvier.",
     "t49": "Formule régulière",
     "t50": "Comment ça marche",
     "t51": "1 heure par semaine.",
@@ -802,10 +815,11 @@
     "t55": "Les cours annulés les jours fériés ou en cas de pluie sont rattrapés.",
     "t56": "Trimestres publiés par le club : janvier–mars, avril–juin et septembre–novembre. Un tarif enfant est également proposé.",
     "t57": "Prix par trimestre",
-    "t58": "Du lundi au vendredi avant 18 h, ou le samedi",
-    "t59": "Du lundi au vendredi après 18 h",
+    "t58": "Du lundi au vendredi de 9 h à 18 h",
+    "t59": "Du lundi au vendredi de 18 h à 22 h",
     "t60": "École pour enfants",
     "t61": "Se renseigner sur la liste d'attente",
+    "schoolSignup": "M’inscrire sur la liste d’attente",
     "t62": "Quelle formule vous convient ?",
     "t63": "Les deux formules permettent de progresser ; elles se distinguent surtout par leur souplesse et leur régularité.",
     "t64": "Horaires",
