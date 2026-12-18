@@ -240,8 +240,10 @@
       .school-poster{display:block;width:min(100%,680px);margin:0 auto 28px;border:1px solid var(--line);border-radius:8px;overflow:hidden}
     .school-poster img{display:block;width:100%;height:auto}
     .school-signup{display:flex;justify-content:center;width:min(100%,680px);margin:0 auto 28px}
-    .school-signup .btn{width:100%;min-height:64px;padding:17px 20px;text-align:center;font-size:clamp(1rem,3.8vw,1.3rem);line-height:1.25;font-weight:900;background:#ff4fa3;color:#070707;border:2px solid #ff87c2;border-radius:8px;box-shadow:0 6px 24px rgba(255,79,163,.38)}
-    .school-signup .btn:hover{background:#ff87c2;border-color:#fff;transform:translateY(-1px)}
+    .school-signup .btn{width:100%;min-height:70px;padding:18px 14px;gap:12px;text-align:center;font-size:clamp(1rem,3.8vw,1.3rem);line-height:1.25;font-weight:900;background:#ecff45;color:#111; border:2px solid #f6ff96;border-radius:8px;box-shadow:0 0 0 4px rgba(236,255,69,.15),0 6px 24px rgba(236,255,69,.30)}
+    .school-signup .btn::before,.school-signup .btn::after{content:"✦";flex:none;font-size:1.55em;line-height:1;color:#111}
+    .school-signup .btn:hover{background:#f6ff96;border-color:#fff;transform:translateY(-1px)}
+    @media(max-width:360px){.school-signup .btn{gap:7px;padding:15px 9px}.school-signup .btn::before,.school-signup .btn::after{font-size:1.2em}}
     .school-signup .btn:focus-visible{outline:3px solid #fff;outline-offset:4px}
     .school-signup--primary{margin-top:0;margin-bottom:24px}
     .school-poster:focus-visible{outline:3px solid var(--pink);outline-offset:4px}
@@ -356,11 +358,11 @@
       <p data-i18n="t46">Para quienes buscan continuidad: mismo día y hora cada semana, grupo organizado por nivel y un trimestre completo de entrenamiento.</p>
       <div class="notice"><strong data-i18n="t47">Lista de espera abierta para enero-marzo de 2027.</strong> <span data-i18n="t48">Podés apuntarte hasta la primera semana de enero.</span></div>
     </div>
-    <div class="school-signup school-signup--primary"><a class="btn" href="https://forms.gle/BsnJMaqTBU5ytmrSA" target="_blank" rel="noopener" data-i18n="schoolSignup">Apuntarme a la lista de espera</a></div>
+    <div class="school-signup school-signup--primary"><a class="btn" href="https://forms.gle/BsnJMaqTBU5ytmrSA" target="_blank" rel="noopener" data-i18n="schoolSignup">Apuntarme a las clases trimestrales de enero</a></div>
     <a class="school-poster" href="/cartel-escuela.html" target="_blank" rel="noopener" aria-label="Ver cartel de la escuela trimestral">
       <img src="/cartel-escuela.webp" width="787" height="789" alt="Cartel de la escuela de pádel Fairplay para adultos y niños, enero-marzo 2027" loading="eager">
     </a>
-    <div class="school-signup"><a class="btn" href="https://forms.gle/BsnJMaqTBU5ytmrSA" target="_blank" rel="noopener" data-i18n="schoolSignup">Apuntarme a la lista de espera</a></div>
+    <div class="school-signup"><a class="btn" href="https://forms.gle/BsnJMaqTBU5ytmrSA" target="_blank" rel="noopener" data-i18n="schoolSignup">Apuntarme a las clases trimestrales de enero</a></div>
     <div class="grid">
       <article class="card">
         <span class="tag" data-i18n="t49">Formato estable</span>
@@ -522,7 +524,7 @@
     "t59": "Lunes a viernes de 18 a 22 h",
     "t60": "Escuela infantil",
     "t61": "Consultar lista de espera",
-    "schoolSignup": "Apuntarme a la lista de espera",
+    "schoolSignup": "Apuntarme a las clases trimestrales de enero",
     "t62": "¿Cuál te conviene?",
     "t63": "Las dos opciones sirven para mejorar; cambia principalmente la flexibilidad y la continuidad.",
     "t64": "Horario",
@@ -622,7 +624,7 @@
     "t59": "Monday to Friday, 6 pm to 10 pm",
     "t60": "Children's academy",
     "t61": "Ask about the waiting list",
-    "schoolSignup": "Join the waiting list",
+    "schoolSignup": "Sign up for January term classes",
     "t62": "Which option suits you?",
     "t63": "Both options help you improve; the main differences are flexibility and regularity.",
     "t64": "Schedule",
@@ -722,7 +724,7 @@
     "t59": "De dilluns a divendres de 18 a 22 h",
     "t60": "Escola infantil",
     "t61": "Consulta la llista d'espera",
-    "schoolSignup": "Apuntar-me a la llista d’espera",
+    "schoolSignup": "Apuntar-me a les classes trimestrals de gener",
     "t62": "Quina opció et convé?",
     "t63": "Totes dues opcions serveixen per millorar; canvien principalment la flexibilitat i la continuïtat.",
     "t64": "Horari",
@@ -822,7 +824,7 @@
     "t59": "Du lundi au vendredi de 18 h à 22 h",
     "t60": "École pour enfants",
     "t61": "Se renseigner sur la liste d'attente",
-    "schoolSignup": "M’inscrire sur la liste d’attente",
+    "schoolSignup": "M’inscrire aux cours trimestriels de janvier",
     "t62": "Quelle formule vous convient ?",
     "t63": "Les deux formules permettent de progresser ; elles se distinguent surtout par leur souplesse et leur régularité.",
     "t64": "Horaires",
