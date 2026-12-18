@@ -239,9 +239,11 @@
     }
       .school-poster{display:block;width:min(100%,680px);margin:0 auto 28px;border:1px solid var(--line);border-radius:8px;overflow:hidden}
     .school-poster img{display:block;width:100%;height:auto}
-    .school-signup{display:flex;justify-content:center;margin:0 auto 32px}
-    .school-signup .btn{min-height:48px;text-align:center;max-width:100%}
-    @media(max-width:600px){.school-signup .btn{width:100%}}
+    .school-signup{display:flex;justify-content:center;width:min(100%,680px);margin:0 auto 28px}
+    .school-signup .btn{width:100%;min-height:64px;padding:17px 20px;text-align:center;font-size:clamp(1rem,3.8vw,1.3rem);line-height:1.25;font-weight:900;background:#ff4fa3;color:#070707;border:2px solid #ff87c2;border-radius:8px;box-shadow:0 6px 24px rgba(255,79,163,.38)}
+    .school-signup .btn:hover{background:#ff87c2;border-color:#fff;transform:translateY(-1px)}
+    .school-signup .btn:focus-visible{outline:3px solid #fff;outline-offset:4px}
+    .school-signup--primary{margin-top:0;margin-bottom:24px}
     .school-poster:focus-visible{outline:3px solid var(--pink);outline-offset:4px}
   </style>
 
@@ -354,6 +356,7 @@
       <p data-i18n="t46">Para quienes buscan continuidad: mismo día y hora cada semana, grupo organizado por nivel y un trimestre completo de entrenamiento.</p>
       <div class="notice"><strong data-i18n="t47">Lista de espera abierta para enero-marzo de 2027.</strong> <span data-i18n="t48">Podés apuntarte hasta la primera semana de enero.</span></div>
     </div>
+    <div class="school-signup school-signup--primary"><a class="btn" href="https://forms.gle/BsnJMaqTBU5ytmrSA" target="_blank" rel="noopener" data-i18n="schoolSignup">Apuntarme a la lista de espera</a></div>
     <a class="school-poster" href="/cartel-escuela.html" target="_blank" rel="noopener" aria-label="Ver cartel de la escuela trimestral">
       <img src="/cartel-escuela.webp" width="787" height="789" alt="Cartel de la escuela de pádel Fairplay para adultos y niños, enero-marzo 2027" loading="eager">
     </a>
